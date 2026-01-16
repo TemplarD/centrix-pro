@@ -1,0 +1,40 @@
+{
+  "productContainers": [
+    {
+      "selector": "[class*=\"product\"]",
+      "count": 17,
+      "sample": "<div class=\"CatalogPage_productTilesListing__rz6_a\"><div class=\"ProductTilesListing_root__tVxKR\" data-products=\"true\"><div class=\"UiListingTiles_listingSlot__3w7M0\" style=\"grid-row:3\"></div><article class=\"UiProductTileMain_root__Zk2eh UiProductTileMain_listing__t356q\"><div class=\"UiProductTileMain_info__p26sM\"><a class=\"ProductImage_productPicture__6KSl8\" href=\"/product/tomaty-cherri-flamenko-krasnye-kruglye--1293724\" tabindex=\"-1\"><div class=\"ProductImage_picture__wcKdl\"><div data-carousel=\"1\""
+    },
+    {
+      "selector": "[class*=\"item\"]",
+      "count": 22,
+      "sample": "<li class=\"Breadcrumbs_item__evzwt\" itemscope=\"\" itemprop=\"itemListElement\" itemtype=\"https://schema.org/ListItem\"><span class=\"Breadcrumbs_crumb__2rdEH\"><a href=\"/\" class=\"Breadcrumbs_link__peub_\" itemprop=\"item\"><span itemprop=\"name\">Главная</span></a><meta itemprop=\"position\" content=\"1\"></span></li>"
+    }
+  ],
+  "priceElements": [
+    {
+      "selector": "[class*=\"price\"]",
+      "count": 23,
+      "sample": "289 ₽/шт"
+    }
+  ],
+  "titleElements": [
+    {
+      "selector": "[class*=\"title\"]",
+      "count": 23,
+      "sample": "Перекрёсток Впрок: мобильное приложение"
+    },
+    {
+      "selector": "[class*=\"name\"]",
+      "count": 39,
+      "sample": "Цена, руб."
+    },
+    {
+      "selector": "h4",
+      "count": 1,
+      "sample": "Перекрёсток Впрок: мобильное приложение"
+    }
+  ],
+  "pageTitle": "Свежие помидоры - купить томаты, цены в интернет магазине Впрок Перекрёсток",
+  "totalElements": 1678
+}
