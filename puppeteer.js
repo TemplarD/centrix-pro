@@ -179,6 +179,8 @@ async function extractProductData(page) {
         
         // Пробуем разные селекторы для цен
         const priceSelectors = [
+            '.Price_role_discount__l_tpE', // Акционная цена
+            '.Price_role_regular__X6X4D', // Обычная цена
             '.price-current',
             '.price__current',
             '[data-testid="price-current"]',
@@ -188,6 +190,7 @@ async function extractProductData(page) {
         ];
         
         const priceOldSelectors = [
+            '.Price_role_old__r1uT1', // Старая цена
             '.price-old',
             '.price__old',
             '[data-testid="price-old"]',
@@ -233,6 +236,7 @@ async function extractProductData(page) {
         // Извлечение рейтинга
         let rating = null;
         const ratingSelectors = [
+            '.Summary_title__lRoWU', // Рейтинг товара
             '.rating-value',
             '.rating__value',
             '[data-testid="rating"]',
@@ -271,6 +275,7 @@ async function extractProductData(page) {
         // Извлечение количества отзывов
         let reviewCount = null;
         const reviewSelectors = [
+            '.ActionsRow_reviewsWrapper__D7I6c', // Обертка с отзывами
             '.reviews-count',
             '.reviews__count',
             '[data-testid="reviews-count"]',
@@ -282,10 +287,30 @@ async function extractProductData(page) {
         for (const selector of reviewSelectors) {
             const reviewText = getText(selector);
             if (reviewText) {
-                const reviewNumber = extractNumber(reviewText);
-                if (reviewNumber && reviewNumber >= 0) {
-                    reviewCount = reviewNumber;
-                    break;
+                console.log(`Найден текст отзывов: "${reviewText}"`);
+                
+                // Ищем шаблон "рейтинг.число отзывов"
+                const reviewMatch = reviewText.match(/\d+\.\d+(\d+)\s+отзыв/);
+                if (reviewMatch) {
+                    const reviewNumber = parseInt(reviewMatch[1]);
+                    if (reviewNumber >= 0 && reviewNumber < 100000) {
+                        reviewCount = reviewNumber;
+                        console.log(`Извлечено количество отзывов: ${reviewCount}`);
+                        break;
+                    }
+                }
+                
+                // Если не сработало, пробуем обычный шаблон
+                if (!reviewCount) {
+                    const simpleMatch = reviewText.match(/(\d{1,6})\s+отзыв/);
+                    if (simpleMatch) {
+                        const reviewNumber = parseInt(simpleMatch[1]);
+                        if (reviewNumber >= 0 && reviewNumber < 100000) {
+                            reviewCount = reviewNumber;
+                            console.log(`Извлечено количество отзывов (простой): ${reviewCount}`);
+                            break;
+                        }
+                    }
                 }
             }
         }

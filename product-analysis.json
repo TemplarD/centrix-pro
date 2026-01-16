@@ -1,0 +1,524 @@
+{
+  "prices": [
+    {
+      "className": "Price_price__QzA8L Price_size_XS__ESEhJ Price_role_old__r1uT1",
+      "text": "179 ₽",
+      "innerHTML": "179<span class=\"Price_fraction__lcfu_\"> ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_XL__MHvC1 Price_role_discount__l_tpE",
+      "text": "129,99 ₽/шт",
+      "innerHTML": "129<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_XS__ESEhJ Price_role_old__r1uT1",
+      "text": "179 ₽",
+      "innerHTML": "179<span class=\"Price_fraction__lcfu_\"> <!-- -->₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_XL__MHvC1 Price_role_discount__l_tpE",
+      "text": "129,99 ₽/шт",
+      "innerHTML": "129<span class=\"Price_fraction__lcfu_\">,99 <!-- -->₽<span class=\"\">/<!-- -->шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "118 ₽Скидка −12% 104 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">118<span class=\"Price_fraction__lcfu_\"> ₽</span></span><span class=\"Di"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "118 ₽",
+      "innerHTML": "118<span class=\"Price_fraction__lcfu_\"> ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "104 ₽/шт",
+      "innerHTML": "104<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "54,9 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">54<span class=\"Price_fraction__lcfu_\">,9 ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "54,9 ₽/шт",
+      "innerHTML": "54<span class=\"Price_fraction__lcfu_\">,9 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "58,5 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">58<span class=\"Price_fraction__lcfu_\">,5 ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "58,5 ₽/шт",
+      "innerHTML": "58<span class=\"Price_fraction__lcfu_\">,5 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "110 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">110<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "110 ₽/шт",
+      "innerHTML": "110<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "158 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">158<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "158 ₽/шт",
+      "innerHTML": "158<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "113 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">113<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "113 ₽/шт",
+      "innerHTML": "113<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "61,99 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">61<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "61,99 ₽/шт",
+      "innerHTML": "61<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "112 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">112<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "112 ₽/шт",
+      "innerHTML": "112<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "231,7 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">231<span class=\"Price_fraction__lcfu_\">,7 ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "231,7 ₽/шт",
+      "innerHTML": "231<span class=\"Price_fraction__lcfu_\">,7 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "105,99 ₽Скидка −15% 89,99 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">105<span class=\"Price_fraction__lcfu_\">,99 ₽</span></span><span class="
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "105,99 ₽",
+      "innerHTML": "105<span class=\"Price_fraction__lcfu_\">,99 ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "89,99 ₽/шт",
+      "innerHTML": "89<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "199,8 ₽Скидка −40% 119,8 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">199<span class=\"Price_fraction__lcfu_\">,8 ₽</span></span><span class=\""
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "199,8 ₽",
+      "innerHTML": "199<span class=\"Price_fraction__lcfu_\">,8 ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "119,8 ₽/шт",
+      "innerHTML": "119<span class=\"Price_fraction__lcfu_\">,8 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "449 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">449<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "449 ₽/шт",
+      "innerHTML": "449<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "40,9 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">40<span class=\"Price_fraction__lcfu_\">,9 ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "40,9 ₽/шт",
+      "innerHTML": "40<span class=\"Price_fraction__lcfu_\">,9 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "114 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">114<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "114 ₽/шт",
+      "innerHTML": "114<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "1 299 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">1&nbsp;299<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "1 299 ₽/шт",
+      "innerHTML": "1&nbsp;299<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "339,99 ₽Скидка −15% 289,99 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">339<span class=\"Price_fraction__lcfu_\">,99 ₽</span></span><span class="
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "339,99 ₽",
+      "innerHTML": "339<span class=\"Price_fraction__lcfu_\">,99 ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "289,99 ₽/шт",
+      "innerHTML": "289<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "120 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">120<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "120 ₽/шт",
+      "innerHTML": "120<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "239,99 ₽Скидка −25% 179,99 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">239<span class=\"Price_fraction__lcfu_\">,99 ₽</span></span><span class="
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "239,99 ₽",
+      "innerHTML": "239<span class=\"Price_fraction__lcfu_\">,99 ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "179,99 ₽/шт",
+      "innerHTML": "179<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD",
+      "text": "109,99 ₽Скидка −27% 79,99 ₽/шт",
+      "innerHTML": "<span class=\"UiProductTileRecommended_oldPrice__YplA4\"><span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1\">109<span class=\"Price_fraction__lcfu_\">,99 ₽</span></span><span class="
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_old__r1uT1",
+      "text": "109,99 ₽",
+      "innerHTML": "109<span class=\"Price_fraction__lcfu_\">,99 ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_discount__l_tpE",
+      "text": "79,99 ₽/шт",
+      "innerHTML": "79<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "89 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">89<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "89 ₽/шт",
+      "innerHTML": "89<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "370 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">370<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "370 ₽/шт",
+      "innerHTML": "370<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "499 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">499<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "499 ₽/шт",
+      "innerHTML": "499<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "230 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">230<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "230 ₽/шт",
+      "innerHTML": "230<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "UiProductTileRecommended_priceInfo__hTlXD UiProductTileRecommended_onlyPrice__ceFgF",
+      "text": "255 ₽/шт",
+      "innerHTML": "<span class=\"Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D\">255<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_S__5DkNL Price_role_regular__X6X4D",
+      "text": "255 ₽/шт",
+      "innerHTML": "255<span class=\"Price_fraction__lcfu_\"> ₽<span class=\"\">/шт</span></span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_XS__ESEhJ Price_role_old__r1uT1",
+      "text": "179 ₽",
+      "innerHTML": "179<span class=\"Price_fraction__lcfu_\"> ₽</span>"
+    },
+    {
+      "className": "Price_price__QzA8L Price_size_XL__MHvC1 Price_role_discount__l_tpE",
+      "text": "129,99 ₽/шт",
+      "innerHTML": "129<span class=\"Price_fraction__lcfu_\">,99 ₽<span class=\"\">/шт</span></span>"
+    }
+  ],
+  "ratings": [
+    {
+      "className": "MobileAppBanner_rating__aTcHH",
+      "text": "64 тыc.",
+      "innerHTML": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"60\" height=\"10\" fill=\"none\"><path fill=\"#fff\" d=\"M0 0h10v10H0z\" style=\"mix-blend-mode: darken;\"></path><path fill=\"#FFD600\" d=\"M4.546 1.14a.5.5 0 0 1 .90",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "ActionsRow_stars__EKt42",
+      "text": "4.8",
+      "innerHTML": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" class=\"ActionsRow_starIcon__5OKDP\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.23.3.39.55.42",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "Diagram_ratingItem__Fa3fi",
+      "text": "5",
+      "innerHTML": "<span>5</span><span class=\"Diagram_star__5G7RB\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "Diagram_ratingItem__Fa3fi",
+      "text": "4",
+      "innerHTML": "<span>4</span><span class=\"Diagram_star__5G7RB\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "Diagram_ratingItem__Fa3fi",
+      "text": "3",
+      "innerHTML": "<span>3</span><span class=\"Diagram_star__5G7RB\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "Diagram_ratingItem__Fa3fi",
+      "text": "2",
+      "innerHTML": "<span>2</span><span class=\"Diagram_star__5G7RB\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "Diagram_ratingItem__Fa3fi",
+      "text": "1",
+      "innerHTML": "<span>1</span><span class=\"Diagram_star__5G7RB\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path fill=\"currentColor\" d=\"M7.36.42a.7.7 0 0 1 1.28 0l1.82 4.16c.1.",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    },
+    {
+      "className": "AuthorReviewInfo_rating__1jh1y",
+      "text": "",
+      "innerHTML": "<div class=\"Rating_root__sjjtR Rating_size_M__MZ2p_ Rating_color_accent__TpSWB\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\" class=\"Rating_star__G0xNX\"><path fill",
+      "attributes": {
+        "rating": null,
+        "value": null,
+        "ariaLabel": null
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "className": "GalleryPreviews_root__wtIcq GalleryPreviews_vertical__eImqv GalleryBlock_previews__IQ8rl",
+      "text": "",
+      "innerHTML": "<div class=\"GalleryPreviews_left__mGT7G\"><button type=\"button\" class=\"Button_button__uHbCf Button_size_L__CGBpF Arrow_arrowGhost__057XL Arrow_size_M__eGyP2 Button_rounded__QAhEL\"><svg width=\"24\" heigh"
+    },
+    {
+      "className": "GalleryPreviews_left__mGT7G",
+      "text": "",
+      "innerHTML": "<button type=\"button\" class=\"Button_button__uHbCf Button_size_L__CGBpF Arrow_arrowGhost__057XL Arrow_size_M__eGyP2 Button_rounded__QAhEL\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" xmlns=\"http://"
+    },
+    {
+      "className": "ScrollableCarousel_slides__AS6wz GalleryPreviews_carousel__k6ey_ ScrollableCarousel_vertical__hzOgW ScrollableCarousel_fixedSize__NcNli",
+      "text": "",
+      "innerHTML": "<div class=\"GalleryPreviews_previewSlide__qiJZg GalleryPreviews_active__LKLjD\"><picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/ld/ps/mfmtjpo6ug"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg GalleryPreviews_active__LKLjD",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/ld/ps/mfmtjpo6ugn5ruwl7q74hlztkjlvpsld.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/ld/ps/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/ld/ps/mfmtjpo6ugn5ruwl7q74hlztkjlvpsld.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/ld/ps/mfmtjpo6ugn5ruwl7q74hlztkjlvpsld.jpeg\" alt=\"фото 1\" cla"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/7s/x2/nyzy2cnetg7rilzwj6zic2fgcun4x27s.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/7s/x2/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/7s/x2/nyzy2cnetg7rilzwj6zic2fgcun4x27s.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/7s/x2/nyzy2cnetg7rilzwj6zic2fgcun4x27s.jpeg\" alt=\"фото 2\" cla"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/me/5k/4jlggflsowszg3spxclqeentjj3c5kme.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/me/5k/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/me/5k/4jlggflsowszg3spxclqeentjj3c5kme.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/me/5k/4jlggflsowszg3spxclqeentjj3c5kme.jpeg\" alt=\"фото 3\" cla"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/kg/37/pjsbbwvfnzhsbr363fnfi32sypct37kg.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/kg/37/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/kg/37/pjsbbwvfnzhsbr363fnfi32sypct37kg.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/kg/37/pjsbbwvfnzhsbr363fnfi32sypct37kg.jpeg\" alt=\"фото 4\" cla"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/nw/7a/sv4hxsdlrq7cbmwbzhebyrkipxry7anw.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/nw/7a/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/nw/7a/sv4hxsdlrq7cbmwbzhebyrkipxry7anw.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/nw/7a/sv4hxsdlrq7cbmwbzhebyrkipxry7anw.jpeg\" alt=\"фото 5\" cla"
+    },
+    {
+      "className": "GalleryPreviews_previewSlide__qiJZg",
+      "text": "",
+      "innerHTML": "<picture class=\"GalleryPreviews_productPreview__rw1Lj\"><img srcset=\"https://media.vprok.ru/products/x120/qm/jz/qmbnupfo5vzixxq4j4vm3sucvwcfjzqm.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/qm/jz/"
+    },
+    {
+      "className": "GalleryPreviews_productPreview__rw1Lj",
+      "text": "",
+      "innerHTML": "<img srcset=\"https://media.vprok.ru/products/x120/qm/jz/qmbnupfo5vzixxq4j4vm3sucvwcfjzqm.jpeg 2x\" src=\"https://media.vprok.ru/products/x60/qm/jz/qmbnupfo5vzixxq4j4vm3sucvwcfjzqm.jpeg\" alt=\"фото 6\" cla"
+    },
+    {
+      "className": "GalleryPreviews_right__ZG27y",
+      "text": "",
+      "innerHTML": "<button type=\"button\" class=\"Button_button__uHbCf Button_size_L__CGBpF Arrow_arrowGhost__057XL Arrow_size_M__eGyP2 Button_rounded__QAhEL\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" xmlns=\"http://"
+    },
+    {
+      "className": "ActionsRow_reviewsWrapper__D7I6c",
+      "text": "4.81157 отзывов",
+      "innerHTML": "<a href=\"/product/domik-v-derevne-dom-v-der-moloko-ster-3-2-950g--309202/reviews\" class=\"ActionsRow_stars__EKt42\" title=\"Оценка: 4.8\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" vie"
+    },
+    {
+      "className": "ActionsRow_reviews__AfSj_",
+      "text": "1157 отзывов",
+      "innerHTML": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" class=\"ActionsRow_reviewsIcon__uzfME\"><path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M5.75 17.82a.53.53 0 0 0-.536-.525C3.4"
+    },
+    {
+      "className": {},
+      "text": "",
+      "innerHTML": "<path fill=\"currentColor\" fill-rule=\"evenodd\" d=\"M5.75 17.82a.53.53 0 0 0-.536-.525C3.44 17.295 2 15.885 2 14.147V6.672C2 4.644 3.679 3 5.75 3h12.5C20.321 3 22 4.644 22 6.672v6.95c0 2.029-1.679 3.673-"
+    },
+    {
+      "className": "InformationBlock_reviewPoints__tNDhg",
+      "text": "",
+      "innerHTML": ""
+    },
+    {
+      "className": "Summary_reviewsContainer__qTWIu",
+      "text": "4.8",
+      "innerHTML": "<div class=\"Summary_itemContainer__QUwCX\"><div class=\"Summary_title__lRoWU\" itemprop=\"ratingValue\">4.8</div><div class=\"Rating_root__sjjtR Rating_size_XL___GYZt Rating_color_accent__TpSWB\"><svg width="
+    },
+    {
+      "className": "Summary_reviewsContainer__qTWIu Summary_reviewsCountContainer___aY6I",
+      "text": "1,2КоценокОценок товара",
+      "innerHTML": "<div class=\"Summary_itemContainer__QUwCX\"><div class=\"Summary_title__lRoWU\">1,2К<span class=\"Summary_reviewsDescription__aEpHa Summary_showTablet__cb4dY\">оценок</span></div><span class=\"Summary_review"
+    },
+    {
+      "className": "Summary_reviewsDescription__aEpHa Summary_showTablet__cb4dY",
+      "text": "оценок",
+      "innerHTML": "оценок"
+    },
+    {
+      "className": "Summary_reviewsDescription__aEpHa Summary_hiddenTablet__o6zns",
+      "text": "Оценок товара",
+      "innerHTML": "Оценок товара"
+    },
+    {
+      "className": "Summary_reviewsContainerTablet__G31JM",
+      "text": "4.81,2КоценокОценок товара",
+      "innerHTML": "<div class=\"Summary_itemContainer__QUwCX\"><div class=\"Summary_title__lRoWU\" itemprop=\"ratingValue\">4.8</div><div class=\"Rating_root__sjjtR Rating_size_XL___GYZt Rating_color_accent__TpSWB\"><svg width="
+    },
+    {
+      "className": "Summary_reviewsDescription__aEpHa Summary_showTablet__cb4dY",
+      "text": "оценок",
+      "innerHTML": "оценок"
+    },
+    {
+      "className": "Summary_reviewsDescription__aEpHa Summary_hiddenTablet__o6zns",
+      "text": "Оценок товара",
+      "innerHTML": "Оценок товара"
+    }
+  ],
+  "pageTitle": "Молоко Домик в деревне ультрапастеризованное 3.2% 950г - купить с доставкой в Впрок Перекрёсток по цене 129.99 руб."
+}
